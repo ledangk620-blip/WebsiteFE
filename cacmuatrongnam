@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+
+<body bgcolor="lightblue">
+    <center>
+
+        <h1>CÁC MÙA TRONG NĂM</h1>
+
+        <img src="anh.jpg" width="600" alt="Hình ảnh các mùa">
+        <br><br>
+
+        <table border="2" bordercolor="blue" width="600">
+            <tr align="center">
+                <td><a href="muaxuan.htm" target="main">Mùa xuân</a></td>
+                <td><a href="muaha.htm" target="main">Mùa hạ</a></td>
+                <td><a href="muathu.htm" target="main">Mùa thu</a></td>
+                <td><a href="muadong.htm" target="main">Mùa đông</a></td>
+            </tr>
+            <tr>
+                <td colspan="4" height="400">
+                    <
+                </td>
+            </tr>
+        </table>
+
+    </center>
+</body>
+
+</html>
